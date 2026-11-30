@@ -10,4 +10,4 @@ RUN apk update && apk add --no-cache bash openssl curl &&\
     chmod +x index.js &&\
     npm install
 
-CMD ["node", "index.js"]
+CMD ["npm", "start"]
